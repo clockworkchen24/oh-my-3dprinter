@@ -1,0 +1,23 @@
+# Virtual environments & Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Node
+node_modules/
+
+# Secrets & local overrides
+.env
+.env.*
+!.env.example
+.mcp.local.json
+
+# Generated Windows directory junctions (recreated via setup.ps1)
+.agents/skills/
+
+# OS / Editor / Stray files
+.DS_Store
+Thumbs.db
+$null

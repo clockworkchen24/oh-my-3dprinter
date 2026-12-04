@@ -1,0 +1,21 @@
+[submodule "mcp/mcp-for-blender"]
+	path = mcp/mcp-for-blender
+	url = https://github.com/ahujasid/mcp-for-blender.git
+[submodule "mcp/bambu-printer-mcp"]
+	path = mcp/bambu-printer-mcp
+	url = https://github.com/DMontgomery40/bambu-printer-mcp.git
+[submodule "mcp/Kiln"]
+	path = mcp/Kiln
+	url = https://github.com/codeofaxel/Kiln.git
+[submodule "skills/bambu-studio-ai"]
+	path = skills/bambu-studio-ai
+	url = https://github.com/heyixuan2/bambu-studio-ai.git
+[submodule "skills/arjun988-blender-skills"]
+	path = skills/arjun988-blender-skills
+	url = https://github.com/arjun988/blender-skills.git
+[submodule "skills/el4cteo-blender-skills"]
+	path = skills/el4cteo-blender-skills
+	url = https://github.com/EL4CTEO/blender-skills.git
+[submodule "skills/blender-kiln"]
+	path = skills/blender-kiln
+	url = https://github.com/elithril/blender-kiln.git
