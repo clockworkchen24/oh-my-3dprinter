@@ -7,21 +7,12 @@
     "bambu-printer": {
       "command": "node",
       "args": [
+        "--env-file-if-exists=G:\\oh-my-3dprinter\\.env",
         "G:\\oh-my-3dprinter\\mcp\\bambu-printer-mcp\\dist\\index.js"
       ],
       "env": {
-        "MCP_TRANSPORT": "stdio",
-        "PRINTER_HOST": "192.168.1.100",
-        "BAMBU_SERIAL": "your_serial_number",
-        "BAMBU_TOKEN": "your_lan_access_code",
-        "BAMBU_MODEL": ""
+        "MCP_TRANSPORT": "stdio"
       }
-    },
-    "kiln": {
-      "command": "G:\\oh-my-3dprinter\\mcp\\Kiln\\kiln\\.venv\\Scripts\\kiln3d.exe",
-      "args": [
-        "serve"
-      ]
     }
   }
 }

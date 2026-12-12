@@ -4,9 +4,6 @@
 [submodule "mcp/bambu-printer-mcp"]
 	path = mcp/bambu-printer-mcp
 	url = https://github.com/DMontgomery40/bambu-printer-mcp.git
-[submodule "mcp/Kiln"]
-	path = mcp/Kiln
-	url = https://github.com/codeofaxel/Kiln.git
 [submodule "skills/bambu-studio-ai"]
 	path = skills/bambu-studio-ai
 	url = https://github.com/heyixuan2/bambu-studio-ai.git
